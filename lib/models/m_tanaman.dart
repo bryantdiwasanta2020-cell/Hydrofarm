@@ -1,0 +1,1 @@
+export '../model/tanaman.dart';
